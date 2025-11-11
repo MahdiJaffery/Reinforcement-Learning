@@ -1,0 +1,5 @@
+tensorflow-cpu
+keras
+gym
+stable-baselines3
+shimmy>=2.0
